@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Marathi:wght@400;500;600;700;800&family=Noto+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans", "Noto Sans Marathi", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #F97316;
+  --color-secondary: #1F2937;
+  --color-accent: #FACC15;
+  --color-text-main: #111827;
+  --color-text-sub: #6B7280;
+  
+  --shadow-sleek: 0 4px 20px rgba(0,0,0,0.08);
+  --shadow-primary-btn: 0 10px 15px -3px rgba(249, 115, 22, 0.3);
+  --shadow-whatsapp-btn: 0 10px 15px -3px rgba(37, 211, 102, 0.3);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply text-text-main antialiased;
+  }
+}
+
+.bg-sleek-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #fff7ed 100%);
+}
+
+.glass-navbar {
+  @apply bg-white/90 backdrop-blur-md border-b border-gray-100;
+}
+
+.btn-transition {
+  @apply transition-all duration-300 active:scale-95 hover:-translate-y-0.5;
+}
